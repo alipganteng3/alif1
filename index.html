@@ -4,92 +4,103 @@
     <title>Data Siswa</title>
     <style>
         body {
-            font-family: Arial, sans-serif;
-            background-color: #eef2f7;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
             padding: 30px;
+            margin: 0;
         }
 
         h2 {
             text-align: center;
-            color: #2c3e50;
+            color: #ffffff;
+            margin-bottom: 20px;
         }
 
         .container {
-            background: #ffffff;
-            padding: 20px;
-            border-radius: 10px;
-            max-width: 800px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 25px;
+            border-radius: 15px;
+            max-width: 850px;
             margin: auto;
-            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            backdrop-filter: blur(10px);
         }
 
         input {
-            padding: 10px;
+            padding: 12px;
             margin: 6px 0;
             width: 100%;
-            border-radius: 6px;
-            border: 1px solid #dcdfe6;
-            transition: 0.2s;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            transition: 0.3s;
+            font-size: 14px;
         }
 
         input:focus {
-            border-color: #5c7cfa;
+            border-color: #667eea;
             outline: none;
-            box-shadow: 0 0 4px rgba(92,124,250,0.3);
+            box-shadow: 0 0 6px rgba(102,126,234,0.4);
         }
 
         button {
-            padding: 8px 15px;
+            padding: 10px 18px;
             margin-top: 10px;
             border: none;
-            border-radius: 6px;
+            border-radius: 8px;
             cursor: pointer;
-            font-weight: 500;
-            transition: 0.2s;
+            font-weight: 600;
+            transition: 0.3s;
         }
 
         button:hover {
-            opacity: 0.9;
+            transform: scale(1.05);
         }
 
         .btn-simpan {
-            background-color: #5c7cfa;
+            background: linear-gradient(135deg, #667eea, #5a67d8);
             color: white;
         }
 
         .btn-edit {
-            background-color: #f6ad55;
+            background: linear-gradient(135deg, #f6ad55, #ed8936);
             color: white;
         }
 
         .btn-hapus {
-            background-color: #f56565;
+            background: linear-gradient(135deg, #f56565, #e53e3e);
             color: white;
         }
 
         table {
             width: 100%;
             border-collapse: collapse;
-            margin-top: 15px;
+            margin-top: 20px;
+            overflow: hidden;
+            border-radius: 10px;
         }
 
         th {
-            background-color: #5c7cfa;
+            background: linear-gradient(135deg, #667eea, #5a67d8);
             color: white;
+            font-weight: 600;
         }
 
         th, td {
-            padding: 10px;
+            padding: 12px;
             text-align: center;
-            border-bottom: 1px solid #eee;
+        }
+
+        tr {
+            transition: 0.2s;
         }
 
         tr:nth-child(even) {
-            background-color: #f8f9fc;
+            background-color: #f4f6ff;
         }
 
         tr:hover {
-            background-color: #f1f3ff;
+            background-color: #e0e7ff;
+            transform: scale(1.01);
         }
 
         tfoot td {
